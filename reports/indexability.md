@@ -20,76 +20,76 @@
 | URL | Score | Verdict | Failing checks |
 |---|---:|---|---|
 | `/` | 80 | NOT-INDEXABLE | canonical, sitemap, title |
-| `/berita/` | 87 | WORTHY | sitemap, title, meta_description |
-| `/category/cleaning-kaca/` | 87 | WORTHY | sitemap, title, meta_description |
-| `/category/kaca-film/` | 87 | WORTHY | sitemap, title, meta_description |
-| `/cleaning-kaca-gedung-bandung` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-bandung-barat` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-banjar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-bekasi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-bogor` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-ciamis` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-cianjur` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-cilegon` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-cimahi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-cirebon` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-depok` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-garut` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-indramayu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-jakarta-barat` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-jakarta-pusat` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-jakarta-selatan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-jakarta-timur` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-jakarta-utara` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-karawang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-kepulauan-seribu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-kuningan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-lebak` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-majalengka` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-pandeglang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-pangandaran` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-purwakarta` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-serang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-subang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-sukabumi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-sumedang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-tangerang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-tangerang-selatan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/cleaning-kaca-gedung-tasikmalaya` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
+| `/berita/` | 90 | WORTHY | sitemap, title |
+| `/category/cleaning-kaca/` | 90 | WORTHY | sitemap, title |
+| `/category/kaca-film/` | 90 | WORTHY | sitemap, title |
+| `/cleaning-kaca-gedung-bandung` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-bandung-barat` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-banjar` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-bekasi` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-bogor` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-ciamis` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-cianjur` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-cilegon` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-cimahi` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-cirebon` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-depok` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-garut` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-indramayu` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-jakarta-barat` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-jakarta-pusat` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-jakarta-selatan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-jakarta-timur` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-jakarta-utara` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-karawang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-kepulauan-seribu` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-kuningan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-lebak` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-majalengka` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-pandeglang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-pangandaran` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-purwakarta` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-serang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-subang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-sukabumi` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-sumedang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-tangerang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-tangerang-selatan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/cleaning-kaca-gedung-tasikmalaya` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
 | `/cleaning-kaca/` | 90 | WORTHY | sitemap, title |
-| `/kaca-film-gedung-bandung` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-bandung-barat` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-banjar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-bekasi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-bogor` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-ciamis` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-cianjur` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-cilegon` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-cimahi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-cirebon` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-depok` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-garut` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-indramayu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-jakarta-barat` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-jakarta-pusat` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-jakarta-selatan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-jakarta-timur` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-jakarta-utara` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-karawang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-kepulauan-seribu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-kuningan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-lebak` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-majalengka` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-pandeglang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-pangandaran` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-purwakarta` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-serang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-subang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-sukabumi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-sumedang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-tangerang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-tangerang-selatan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kaca-film-gedung-tasikmalaya` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
+| `/kaca-film-gedung-bandung` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-bandung-barat` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-banjar` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-bekasi` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-bogor` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-ciamis` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-cianjur` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-cilegon` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-cimahi` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-cirebon` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-depok` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-garut` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-indramayu` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-jakarta-barat` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-jakarta-pusat` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-jakarta-selatan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-jakarta-timur` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-jakarta-utara` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-karawang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-kepulauan-seribu` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-kuningan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-lebak` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-majalengka` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-pandeglang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-pangandaran` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-purwakarta` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-serang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-subang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-sukabumi` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-sumedang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-tangerang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-tangerang-selatan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kaca-film-gedung-tasikmalaya` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
 | `/kaca-film/` | 90 | WORTHY | sitemap, title |
 | `/kaca-film/3m/` | 90 | WORTHY | sitemap, title |
 | `/kaca-film/solar-gard/` | 90 | WORTHY | sitemap, title |
